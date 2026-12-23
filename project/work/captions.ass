@@ -1,0 +1,66 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,56,&H00FFFFFF,&H0000E5FF,&H0012121A,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,40,40,255,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.22,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}He
+Dialogue: 0,0:00:00.22,0:00:00.34,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}made
+Dialogue: 0,0:00:00.34,0:00:00.52,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}every
+Dialogue: 0,0:00:00.52,0:00:00.80,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}train
+Dialogue: 0,0:00:00.80,0:00:01.00,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}wheel
+Dialogue: 0,0:00:01.00,0:00:01.26,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}slightly
+Dialogue: 0,0:00:01.26,0:00:01.52,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}crooked
+Dialogue: 0,0:00:01.52,0:00:01.72,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}on
+Dialogue: 0,0:00:01.72,0:00:02.19,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}purpose.
+Dialogue: 0,0:00:02.62,0:00:02.68,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}Two
+Dialogue: 0,0:00:02.68,0:00:02.86,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}rival
+Dialogue: 0,0:00:02.86,0:00:03.36,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}railroads
+Dialogue: 0,0:00:03.36,0:00:03.46,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}are
+Dialogue: 0,0:00:03.46,0:00:03.62,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}racing
+Dialogue: 0,0:00:03.62,0:00:03.92,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}around
+Dialogue: 0,0:00:03.92,0:00:04.24,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}Devil's
+Dialogue: 0,0:00:04.24,0:00:04.61,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}Canyon.
+Dialogue: 0,0:00:04.88,0:00:05.00,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}His
+Dialogue: 0,0:00:05.00,0:00:05.16,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}boss
+Dialogue: 0,0:00:05.16,0:00:05.38,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}goes
+Dialogue: 0,0:00:05.38,0:00:05.85,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}purple,
+Dialogue: 0,0:00:06.02,0:00:06.10,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}those
+Dialogue: 0,0:00:06.10,0:00:06.38,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}slanted
+Dialogue: 0,0:00:06.38,0:00:06.56,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}wheels
+Dialogue: 0,0:00:06.56,0:00:06.78,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}will
+Dialogue: 0,0:00:06.78,0:00:06.94,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}wreck
+Dialogue: 0,0:00:06.94,0:00:07.33,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}us.
+Dialogue: 0,0:00:07.58,0:00:07.64,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}The
+Dialogue: 0,0:00:07.64,0:00:07.78,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}rival
+Dialogue: 0,0:00:07.78,0:00:08.04,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}builds
+Dialogue: 0,0:00:08.04,0:00:08.44,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}perfectly
+Dialogue: 0,0:00:08.44,0:00:08.78,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}flat
+Dialogue: 0,0:00:08.78,0:00:09.00,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}wheels
+Dialogue: 0,0:00:09.00,0:00:09.24,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}and
+Dialogue: 0,0:00:09.24,0:00:09.40,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}blasts
+Dialogue: 0,0:00:09.40,0:00:09.99,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}ahead,
+Dialogue: 0,0:00:10.20,0:00:10.38,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}until
+Dialogue: 0,0:00:10.38,0:00:10.54,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}the
+Dialogue: 0,0:00:10.54,0:00:10.76,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}first
+Dialogue: 0,0:00:10.76,0:00:10.96,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}sharp
+Dialogue: 0,0:00:10.96,0:00:11.28,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}turn
+Dialogue: 0,0:00:11.28,0:00:11.62,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}where
+Dialogue: 0,0:00:11.62,0:00:11.86,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}flat
+Dialogue: 0,0:00:11.86,0:00:12.08,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}wheels
+Dialogue: 0,0:00:12.08,0:00:12.40,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}shriek
+Dialogue: 0,0:00:12.40,0:00:12.52,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}off
+Dialogue: 0,0:00:12.52,0:00:12.60,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}the
+Dialogue: 0,0:00:12.60,0:00:12.80,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}rails
+Dialogue: 0,0:00:12.80,0:00:13.26,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}while
+Dialogue: 0,0:00:13.26,0:00:13.38,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}his
+Dialogue: 0,0:00:13.38,0:00:13.54,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}crooked
+Dialogue: 0,0:00:13.54,0:00:13.80,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}cones
+Dialogue: 0,0:00:13.80,0:00:14.04,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}steer
+Dialogue: 0,0:00:14.04,0:00:14.44,Default,,0,0,0,,{\fscx114\fscy114\t(0,70,\fscx100\fscy100)}themselves.

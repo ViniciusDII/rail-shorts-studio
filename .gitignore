@@ -1,0 +1,25 @@
+# Python / virtualenvs
+.venv/
+__pycache__/
+*.pyc
+
+# Node / Playwright
+node_modules/
+project/package-lock.json
+
+# Heavy generated caches / intermediate frames (keep final outputs & scripts!)
+project/frames/
+project/stills/check/
+project/work/qa_thumbs/
+project/work/mixed_pre.wav
+project/work/music.wav
+project/work/sfx.wav
+project/work/voice_15s.wav
+engine/skills_repos/
+engine/_cas/
+
+# Secrets / OAuth credentials (NEVER commit!)
+integrations/youtube/client_secret.json
+integrations/youtube/token.json
+*.env
+.env
