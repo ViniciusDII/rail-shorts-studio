@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,68,&H00FFFFFF,&H0000E5FF,&H00101018,&H80000000,-1,0,0,0,100,100,0,0,1,8,3,2,36,36,238,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.04,0:00:00.12,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}This
+Dialogue: 0,0:00:00.12,0:00:00.30,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}crazy
+Dialogue: 0,0:00:00.30,0:00:00.64,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}guy
+Dialogue: 0,0:00:00.64,0:00:00.88,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}sold
+Dialogue: 0,0:00:00.88,0:00:01.46,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}everything,
+Dialogue: 0,0:00:01.58,0:00:01.74,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}even
+Dialogue: 0,0:00:01.74,0:00:01.88,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}his
+Dialogue: 0,0:00:01.88,0:00:02.02,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}own
+Dialogue: 0,0:00:02.02,0:00:02.52,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}clothes...
+Dialogue: 0,0:00:03.00,0:00:03.12,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}to
+Dialogue: 0,0:00:03.12,0:00:03.31,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}bet
+Dialogue: 0,0:00:03.31,0:00:03.43,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}it
+Dialogue: 0,0:00:03.43,0:00:03.61,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}all
+Dialogue: 0,0:00:03.61,0:00:03.73,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}on
+Dialogue: 0,0:00:03.73,0:00:03.92,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}one
+Dialogue: 0,0:00:03.92,0:00:04.28,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}single
+Dialogue: 0,0:00:04.28,0:00:04.77,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}spin.
+Dialogue: 0,0:00:06.00,0:00:06.16,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}One
+Dialogue: 0,0:00:06.16,0:00:06.52,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}hundred
+Dialogue: 0,0:00:06.52,0:00:07.10,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}thirty-five
+Dialogue: 0,0:00:07.10,0:00:07.52,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}thousand
+Dialogue: 0,0:00:07.52,0:00:07.88,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}dollars
+Dialogue: 0,0:00:07.88,0:00:07.99,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}on
+Dialogue: 0,0:00:07.99,0:00:08.38,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}red.
+Dialogue: 0,0:00:09.00,0:00:09.06,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}The
+Dialogue: 0,0:00:09.06,0:00:09.18,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}ball
+Dialogue: 0,0:00:09.18,0:00:09.64,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}spun,
+Dialogue: 0,0:00:09.70,0:00:09.86,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}and
+Dialogue: 0,0:00:09.86,0:00:10.54,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}spun...
+Dialogue: 0,0:00:11.16,0:00:11.62,Default,,0,0,0,,{\c&H003838FF&\3c&H0000E5FF&\fscx136\fscy136\t(0,90,\fscx110\fscy110)}RED!
+Dialogue: 0,0:00:11.62,0:00:11.77,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}The
+Dialogue: 0,0:00:11.77,0:00:12.06,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}madman
+Dialogue: 0,0:00:12.06,0:00:12.40,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}doubled
+Dialogue: 0,0:00:12.40,0:00:13.06,Default,,0,0,0,,{\fscx116\fscy116\t(0,70,\fscx100\fscy100)}everything!

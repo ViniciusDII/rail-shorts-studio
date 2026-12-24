@@ -1,0 +1,298 @@
+{
+  "meta": {
+    "duration": 13.0,
+    "fps": 30,
+    "total_frames": 390,
+    "word_count": 34
+  },
+  "phrases": [
+    {
+      "id": "seg0",
+      "text": "This crazy guy sold everything, even his own clothes...",
+      "start": 0.04,
+      "end": 2.596,
+      "start_frame": 1,
+      "end_frame": 78,
+      "words": [
+        {
+          "word": "This",
+          "start": 0.04,
+          "end": 0.12,
+          "start_frame": 1,
+          "end_frame": 4
+        },
+        {
+          "word": "crazy",
+          "start": 0.12,
+          "end": 0.3,
+          "start_frame": 4,
+          "end_frame": 9
+        },
+        {
+          "word": "guy",
+          "start": 0.3,
+          "end": 0.64,
+          "start_frame": 9,
+          "end_frame": 19
+        },
+        {
+          "word": "sold",
+          "start": 0.64,
+          "end": 0.88,
+          "start_frame": 19,
+          "end_frame": 26
+        },
+        {
+          "word": "everything,",
+          "start": 0.88,
+          "end": 1.22,
+          "start_frame": 26,
+          "end_frame": 37
+        },
+        {
+          "word": "even",
+          "start": 1.58,
+          "end": 1.74,
+          "start_frame": 47,
+          "end_frame": 52
+        },
+        {
+          "word": "his",
+          "start": 1.74,
+          "end": 1.88,
+          "start_frame": 52,
+          "end_frame": 56
+        },
+        {
+          "word": "own",
+          "start": 1.88,
+          "end": 2.02,
+          "start_frame": 56,
+          "end_frame": 61
+        },
+        {
+          "word": "clothes...",
+          "start": 2.02,
+          "end": 2.28,
+          "start_frame": 61,
+          "end_frame": 68
+        }
+      ]
+    },
+    {
+      "id": "seg1",
+      "text": "to bet it all on one single spin.",
+      "start": 3.0,
+      "end": 4.525,
+      "start_frame": 90,
+      "end_frame": 136,
+      "words": [
+        {
+          "word": "to",
+          "start": 3.0,
+          "end": 3.122,
+          "start_frame": 90,
+          "end_frame": 94
+        },
+        {
+          "word": "bet",
+          "start": 3.122,
+          "end": 3.305,
+          "start_frame": 94,
+          "end_frame": 99
+        },
+        {
+          "word": "it",
+          "start": 3.305,
+          "end": 3.427,
+          "start_frame": 99,
+          "end_frame": 103
+        },
+        {
+          "word": "all",
+          "start": 3.427,
+          "end": 3.61,
+          "start_frame": 103,
+          "end_frame": 108
+        },
+        {
+          "word": "on",
+          "start": 3.61,
+          "end": 3.732,
+          "start_frame": 108,
+          "end_frame": 112
+        },
+        {
+          "word": "one",
+          "start": 3.732,
+          "end": 3.915,
+          "start_frame": 112,
+          "end_frame": 117
+        },
+        {
+          "word": "single",
+          "start": 3.915,
+          "end": 4.281,
+          "start_frame": 117,
+          "end_frame": 128
+        },
+        {
+          "word": "spin.",
+          "start": 4.281,
+          "end": 4.525,
+          "start_frame": 128,
+          "end_frame": 136
+        }
+      ]
+    },
+    {
+      "id": "seg2",
+      "text": "One hundred thirty-five thousand dollars on red.",
+      "start": 6.0,
+      "end": 8.145,
+      "start_frame": 180,
+      "end_frame": 244,
+      "words": [
+        {
+          "word": "One",
+          "start": 6.0,
+          "end": 6.157,
+          "start_frame": 180,
+          "end_frame": 185
+        },
+        {
+          "word": "hundred",
+          "start": 6.157,
+          "end": 6.523,
+          "start_frame": 185,
+          "end_frame": 196
+        },
+        {
+          "word": "thirty-five",
+          "start": 6.523,
+          "end": 7.099,
+          "start_frame": 196,
+          "end_frame": 213
+        },
+        {
+          "word": "thousand",
+          "start": 7.099,
+          "end": 7.517,
+          "start_frame": 213,
+          "end_frame": 226
+        },
+        {
+          "word": "dollars",
+          "start": 7.517,
+          "end": 7.883,
+          "start_frame": 226,
+          "end_frame": 236
+        },
+        {
+          "word": "on",
+          "start": 7.883,
+          "end": 7.988,
+          "start_frame": 236,
+          "end_frame": 240
+        },
+        {
+          "word": "red.",
+          "start": 7.988,
+          "end": 8.145,
+          "start_frame": 240,
+          "end_frame": 244
+        }
+      ]
+    },
+    {
+      "id": "seg3",
+      "text": "The ball spun, and spun...",
+      "start": 9.0,
+      "end": 10.29,
+      "start_frame": 270,
+      "end_frame": 309,
+      "words": [
+        {
+          "word": "The",
+          "start": 9.0,
+          "end": 9.06,
+          "start_frame": 270,
+          "end_frame": 272
+        },
+        {
+          "word": "ball",
+          "start": 9.06,
+          "end": 9.18,
+          "start_frame": 272,
+          "end_frame": 275
+        },
+        {
+          "word": "spun,",
+          "start": 9.18,
+          "end": 9.4,
+          "start_frame": 275,
+          "end_frame": 282
+        },
+        {
+          "word": "and",
+          "start": 9.7,
+          "end": 9.86,
+          "start_frame": 291,
+          "end_frame": 296
+        },
+        {
+          "word": "spun...",
+          "start": 9.86,
+          "end": 10.3,
+          "start_frame": 296,
+          "end_frame": 309
+        }
+      ]
+    },
+    {
+      "id": "seg4",
+      "text": "RED! The madman doubled everything!",
+      "start": 11.15,
+      "end": 12.896,
+      "start_frame": 334,
+      "end_frame": 387,
+      "words": [
+        {
+          "word": "RED!",
+          "start": 11.16,
+          "end": 11.58,
+          "start_frame": 335,
+          "end_frame": 347
+        },
+        {
+          "word": "The",
+          "start": 11.62,
+          "end": 11.767,
+          "start_frame": 349,
+          "end_frame": 353
+        },
+        {
+          "word": "madman",
+          "start": 11.767,
+          "end": 12.062,
+          "start_frame": 353,
+          "end_frame": 362
+        },
+        {
+          "word": "doubled",
+          "start": 12.062,
+          "end": 12.405,
+          "start_frame": 362,
+          "end_frame": 372
+        },
+        {
+          "word": "everything!",
+          "start": 12.405,
+          "end": 12.896,
+          "start_frame": 372,
+          "end_frame": 387
+        }
+      ]
+    }
+  ]
+}

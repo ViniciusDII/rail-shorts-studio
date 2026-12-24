@@ -15,6 +15,16 @@ project/work/mixed_pre.wav
 project/work/music.wav
 project/work/sfx.wav
 project/work/voice_15s.wav
+projects/*/frames/
+projects/*/stills/check/
+projects/*/work/qa_thumbs/
+projects/*/work/mixed_pre.wav
+projects/*/work/music.wav
+projects/*/work/sfx.wav
+projects/*/work/voice_13s.wav
+projects/*/work/seg*.mp3
+projects/*/work/seg*.wav
+projects/*/work/_align_*.wav
 engine/skills_repos/
 engine/_cas/
 

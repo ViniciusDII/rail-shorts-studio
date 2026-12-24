@@ -1,0 +1,37 @@
+[
+  {
+    "id": "seg0",
+    "text": "This crazy guy sold everything, even his own clothes...",
+    "start": 0.04,
+    "end": 2.596,
+    "window_end": 2.94
+  },
+  {
+    "id": "seg1",
+    "text": "to bet it all on one single spin.",
+    "start": 3.0,
+    "end": 4.525,
+    "window_end": 5.92
+  },
+  {
+    "id": "seg2",
+    "text": "One hundred thirty-five thousand dollars on red.",
+    "start": 6.0,
+    "end": 8.145,
+    "window_end": 8.92
+  },
+  {
+    "id": "seg3",
+    "text": "The ball spun, and spun...",
+    "start": 9.0,
+    "end": 10.29,
+    "window_end": 10.34
+  },
+  {
+    "id": "seg4",
+    "text": "RED! The madman doubled everything!",
+    "start": 11.15,
+    "end": 12.896,
+    "window_end": 12.92
+  }
+]
