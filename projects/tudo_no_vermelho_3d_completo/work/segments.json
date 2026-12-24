@@ -1,0 +1,57 @@
+{
+  "duration": 33.17,
+  "silence_gap": [
+    22.853,
+    23.753
+  ],
+  "segments": [
+    {
+      "id": "s01",
+      "text": "Mano, esse urso maluco vendeu TUDO o que tinha... até as próprias roupas!",
+      "start": 0.1,
+      "end": 4.158
+    },
+    {
+      "id": "s02",
+      "text": "Casa, carro, relógio... e alugou um smoking só pra ir pra Las Vegas.",
+      "start": 4.378,
+      "end": 8.604
+    },
+    {
+      "id": "s03",
+      "text": "Tudo pra apostar numa única jogada de roleta!",
+      "start": 8.844,
+      "end": 11.22
+    },
+    {
+      "id": "s04",
+      "text": "Ele empurrou cento e trinta e cinco mil dólares... tudo no vermelho!",
+      "start": 11.46,
+      "end": 14.628
+    },
+    {
+      "id": "s05",
+      "text": "O cassino inteiro parou. Ninguém acreditava no que tava vendo.",
+      "start": 14.888,
+      "end": 18.815
+    },
+    {
+      "id": "s06",
+      "text": "A bolinha girou... girou... e todo mundo prendeu a respiração...",
+      "start": 19.035,
+      "end": 22.853
+    },
+    {
+      "id": "s07",
+      "text": "SETE VERMELHO! O doido dobrou tudo e saiu com duzentos e setenta mil!",
+      "start": 23.753,
+      "end": 28.308
+    },
+    {
+      "id": "s08",
+      "text": "Coragem ou loucura? Me diz aí, você teria essa coragem?",
+      "start": 28.549,
+      "end": 32.616
+    }
+  ]
+}
