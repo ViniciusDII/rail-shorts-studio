@@ -47,7 +47,36 @@ def get_authenticated_service():
     return build("youtube", "v3", credentials=creds)
 
 
-def upload_video(video_path: str, title: str, description: str, tags: list[str], privacy: str, category_id: str = "28", lang: str | None = None):
+def set_thumbnail(youtube, video_id: str, thumb_path: str, wait_sec: int = 60):
+    import time
+    from googleapiclient.http import MediaFileUpload
+
+    if not os.path.exists(thumb_path):
+        raise FileNotFoundError(f"Thumbnail not found: {thumb_path}")
+
+    # Wait until processing succeeds so YouTube does not silently drop Shorts thumbnails
+    deadline = time.time() + wait_sec
+    while time.time() < deadline:
+        res = youtube.videos().list(part="processingDetails", id=video_id).execute()
+        items = res.get("items", [])
+        if items:
+            ps = items[0].get("processingDetails", {}).get("processingStatus")
+            if ps == "succeeded":
+                break
+            if ps == "failed":
+                print(f"Warning: video processing failed; skipping thumbnail upload.")
+                return None
+        time.sleep(3)
+
+    ext = Path(thumb_path).suffix.lower()
+    mime = "image/png" if ext == ".png" else "image/jpeg"
+    media = MediaFileUpload(thumb_path, mimetype=mime, resumable=False)
+    resp = youtube.thumbnails().set(videoId=video_id, media_body=media).execute()
+    print(f"Thumbnail uploaded for {video_id}: {thumb_path}")
+    return resp
+
+
+def upload_video(video_path: str, title: str, description: str, tags: list[str], privacy: str, category_id: str = "28", lang: str | None = None, thumbnail_path: str | None = None):
     from googleapiclient.http import MediaFileUpload
 
     if not os.path.exists(video_path):
@@ -81,6 +110,11 @@ def upload_video(video_path: str, title: str, description: str, tags: list[str],
 
     vid_id = response.get("id")
     print(f"Uploaded! Video URL: https://youtube.com/shorts/{vid_id}")
+    if thumbnail_path:
+        try:
+            set_thumbnail(youtube, vid_id, thumbnail_path)
+        except Exception as e:
+            print(f"Warning: could not set custom thumbnail automatically ({e}). Upload it manually in YouTube Studio.")
     return response
 
 
@@ -93,10 +127,11 @@ def main():
     p.add_argument("--privacy", choices=["private", "unlisted", "public"], default="private")
     p.add_argument("--category", default="28", help="YouTube category ID (28 = Science & Tech)")
     p.add_argument("--lang", default=None, help="Optional BCP-47 language code (e.g. en, pt-BR)")
+    p.add_argument("--thumbnail", default=None, help="Optional path to 9:16 custom cover (JPEG/PNG)")
     args = p.parse_args()
 
     tags = [t.strip() for t in args.tags.split(",") if t.strip()]
-    upload_video(args.file, args.title, args.description, tags, args.privacy, args.category, args.lang)
+    upload_video(args.file, args.title, args.description, tags, args.privacy, args.category, args.lang, args.thumbnail)
 
 
 if __name__ == "__main__":
