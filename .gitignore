@@ -16,7 +16,9 @@ project/work/music.wav
 project/work/sfx.wav
 project/work/voice_15s.wav
 projects/*/frames/
+projects/*/frames_*/
 projects/*/stills/check/
+projects/*/stills/look*/
 projects/*/work/qa_thumbs/
 projects/*/work/mixed_pre.wav
 projects/*/work/music.wav
