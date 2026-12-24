@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,68,&H00FFFFFF,&H0000E5FF,&H00121018,&H80000000,-1,0,0,0,100,100,0,0,1,8,4,2,36,36,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:00.23,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}He
+Dialogue: 0,0:00:00.23,0:00:00.39,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}bet
+Dialogue: 0,0:00:00.39,0:00:00.55,Default,,0,0,0,,{\c&H0048E0FF&\3c&H00121018&\fscx124\fscy124\t(0,80,\fscx106\fscy106)}one
+Dialogue: 0,0:00:00.55,0:00:00.93,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}hundred
+Dialogue: 0,0:00:00.93,0:00:01.53,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}thirty-five
+Dialogue: 0,0:00:01.53,0:00:01.80,Default,,0,0,0,,{\c&H0048E0FF&\3c&H00121018&\fscx124\fscy124\t(0,80,\fscx106\fscy106)}grand...
+Dialogue: 0,0:00:01.80,0:00:01.91,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}on
+Dialogue: 0,0:00:01.91,0:00:02.07,Default,,0,0,0,,{\c&H0048E0FF&\3c&H00121018&\fscx124\fscy124\t(0,80,\fscx106\fscy106)}ONE
+Dialogue: 0,0:00:02.07,0:00:02.45,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}spin!
+Dialogue: 0,0:00:02.45,0:00:02.74,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}House,
+Dialogue: 0,0:00:02.74,0:00:02.92,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}car,
+Dialogue: 0,0:00:02.92,0:00:03.33,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}clothes
+Dialogue: 0,0:00:03.33,0:00:03.56,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}sold
+Dialogue: 0,0:00:03.56,0:00:03.68,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}it
+Dialogue: 0,0:00:03.68,0:00:03.86,Default,,0,0,0,,{\c&H0048E0FF&\3c&H00121018&\fscx124\fscy124\t(0,80,\fscx106\fscy106)}ALL
+Dialogue: 0,0:00:03.86,0:00:04.03,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}for
+Dialogue: 0,0:00:04.03,0:00:04.50,Default,,0,0,0,,{\c&H0048E0FF&\3c&H00121018&\fscx124\fscy124\t(0,80,\fscx106\fscy106)}Vegas!
+Dialogue: 0,0:00:04.50,0:00:04.68,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}The
+Dialogue: 0,0:00:04.68,0:00:04.98,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}whole
+Dialogue: 0,0:00:04.98,0:00:05.33,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}casino
+Dialogue: 0,0:00:05.33,0:00:05.83,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}froze!
+Dialogue: 0,0:00:06.45,0:00:06.74,Default,,0,0,0,,{\c&H0048E0FF&\3c&H00121018&\fscx124\fscy124\t(0,80,\fscx106\fscy106)}One
+Dialogue: 0,0:00:06.74,0:00:07.12,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}ball...
+Dialogue: 0,0:00:07.12,0:00:07.59,Default,,0,0,0,,{\c&H003838FF&\3c&H0000E5FF&\fscx136\fscy136\t(0,85,\fscx110\fscy110)}SEVEN
+Dialogue: 0,0:00:07.59,0:00:08.05,Default,,0,0,0,,{\c&H003838FF&\3c&H0000E5FF&\fscx136\fscy136\t(0,85,\fscx110\fscy110)}RED!
+Dialogue: 0,0:00:08.05,0:00:08.37,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}Doubled
+Dialogue: 0,0:00:08.37,0:00:08.84,Default,,0,0,0,,{\c&H0048E0FF&\3c&H00121018&\fscx124\fscy124\t(0,80,\fscx106\fscy106)}EVERYTHING
+Dialogue: 0,0:00:08.84,0:00:08.93,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}in
+Dialogue: 0,0:00:08.93,0:00:09.07,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}ten
+Dialogue: 0,0:00:09.07,0:00:09.55,Default,,0,0,0,,{\fscx114\fscy114\t(0,65,\fscx100\fscy100)}seconds!

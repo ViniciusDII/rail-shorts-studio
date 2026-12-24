@@ -1,0 +1,35 @@
+{
+  "duration": 10.0,
+  "segments": [
+    {
+      "id": "t01",
+      "text": "He bet one hundred thirty-five grand... on ONE spin!",
+      "start": 0.12,
+      "end": 2.291
+    },
+    {
+      "id": "t02",
+      "text": "House, car, clothes \u2014 sold it ALL for Vegas!",
+      "start": 2.45,
+      "end": 4.326
+    },
+    {
+      "id": "t03",
+      "text": "The whole casino froze!",
+      "start": 4.5,
+      "end": 5.633
+    },
+    {
+      "id": "t04",
+      "text": "One ball... SEVEN RED!",
+      "start": 6.45,
+      "end": 7.878
+    },
+    {
+      "id": "t05",
+      "text": "Doubled EVERYTHING in ten seconds!",
+      "start": 8.05,
+      "end": 9.392
+    }
+  ]
+}
