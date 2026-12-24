@@ -1,0 +1,82 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "duration": 33.17,
+  "silence_gap": [
+    22.853,
+    23.753
+  ],
+  "segments": [
+    {
+      "id": "s01",
+      "text": "Bro, this crazy bear sold EVERYTHING he owned... even his own clothes!",
+      "start": 0.1,
+      "end": 3.873,
+      "raw_dur": 3.773,
+      "budget": 4.138,
+      "tempo": 1.0
+    },
+    {
+      "id": "s02",
+      "text": "His house, his car, his watch... and rented a tuxedo just to fly to Las Vegas.",
+      "start": 4.378,
+      "end": 8.664,
+      "raw_dur": 4.286,
+      "budget": 4.326,
+      "tempo": 1.0
+    },
+    {
+      "id": "s03",
+      "text": "All to bet it on ONE single spin of roulette!",
+      "start": 8.844,
+      "end": 10.481,
+      "raw_dur": 1.637,
+      "budget": 2.476,
+      "tempo": 1.0
+    },
+    {
+      "id": "s04",
+      "text": "He pushed one hundred thirty-five thousand dollars... all on red!",
+      "start": 11.46,
+      "end": 14.159,
+      "raw_dur": 2.699,
+      "budget": 3.288,
+      "tempo": 1.0
+    },
+    {
+      "id": "s05",
+      "text": "The whole casino froze. Nobody could believe what they were seeing.",
+      "start": 14.888,
+      "end": 18.004,
+      "raw_dur": 3.116,
+      "budget": 4.007,
+      "tempo": 1.0
+    },
+    {
+      "id": "s06",
+      "text": "The little ball spun... and spun... and everyone held their breath...",
+      "start": 19.035,
+      "end": 22.188,
+      "raw_dur": 3.153,
+      "budget": 3.778,
+      "tempo": 1.0
+    },
+    {
+      "id": "s07",
+      "text": "SEVEN RED! The madman doubled it all and walked away with two hundred seventy grand!",
+      "start": 23.753,
+      "end": 27.685,
+      "raw_dur": 3.932,
+      "budget": 4.656,
+      "tempo": 1.0
+    },
+    {
+      "id": "s08",
+      "text": "Brave or totally insane? Tell me, would you have the guts?",
+      "start": 28.549,
+      "end": 31.973,
+      "raw_dur": 3.424,
+      "budget": 4.421,
+      "tempo": 1.0
+    }
+  ]
+}

@@ -47,20 +47,24 @@ def get_authenticated_service():
     return build("youtube", "v3", credentials=creds)
 
 
-def upload_video(video_path: str, title: str, description: str, tags: list[str], privacy: str, category_id: str = "28"):
+def upload_video(video_path: str, title: str, description: str, tags: list[str], privacy: str, category_id: str = "28", lang: str | None = None):
     from googleapiclient.http import MediaFileUpload
 
     if not os.path.exists(video_path):
         raise FileNotFoundError(f"Video not found: {video_path}")
 
     youtube = get_authenticated_service()
+    snippet = {
+        "title": title[:100],
+        "description": description,
+        "tags": tags,
+        "categoryId": category_id,  # 28 = Science & Technology
+    }
+    if lang:
+        snippet["defaultLanguage"] = lang
+        snippet["defaultAudioLanguage"] = lang
     body = {
-        "snippet": {
-            "title": title[:100],
-            "description": description,
-            "tags": tags,
-            "categoryId": category_id,  # 28 = Science & Technology
-        },
+        "snippet": snippet,
         "status": {
             "privacyStatus": privacy,
             "selfDeclaredMadeForKids": False,
@@ -88,10 +92,11 @@ def main():
     p.add_argument("--tags", default="", help="Comma-separated SEO tags")
     p.add_argument("--privacy", choices=["private", "unlisted", "public"], default="private")
     p.add_argument("--category", default="28", help="YouTube category ID (28 = Science & Tech)")
+    p.add_argument("--lang", default=None, help="Optional BCP-47 language code (e.g. en, pt-BR)")
     args = p.parse_args()
 
     tags = [t.strip() for t in args.tags.split(",") if t.strip()]
-    upload_video(args.file, args.title, args.description, tags, args.privacy, args.category)
+    upload_video(args.file, args.title, args.description, tags, args.privacy, args.category, args.lang)
 
 
 if __name__ == "__main__":

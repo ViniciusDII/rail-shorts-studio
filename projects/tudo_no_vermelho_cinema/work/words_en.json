@@ -1,0 +1,485 @@
+{
+  "duration": 33.17,
+  "words": [
+    {
+      "word": "Bro,",
+      "start": 0.1,
+      "end": 0.28
+    },
+    {
+      "word": "this",
+      "start": 0.58,
+      "end": 0.78
+    },
+    {
+      "word": "crazy",
+      "start": 0.78,
+      "end": 1.04
+    },
+    {
+      "word": "bear",
+      "start": 1.04,
+      "end": 1.32
+    },
+    {
+      "word": "sold",
+      "start": 1.32,
+      "end": 1.58
+    },
+    {
+      "word": "EVERYTHING",
+      "start": 1.58,
+      "end": 2.06
+    },
+    {
+      "word": "he",
+      "start": 2.06,
+      "end": 2.18
+    },
+    {
+      "word": "owned...",
+      "start": 2.18,
+      "end": 2.84
+    },
+    {
+      "word": "even",
+      "start": 2.84,
+      "end": 3.02
+    },
+    {
+      "word": "his",
+      "start": 3.02,
+      "end": 3.18
+    },
+    {
+      "word": "own",
+      "start": 3.18,
+      "end": 3.32
+    },
+    {
+      "word": "clothes!",
+      "start": 3.32,
+      "end": 3.62
+    },
+    {
+      "word": "His",
+      "start": 4.378,
+      "end": 4.498
+    },
+    {
+      "word": "house,",
+      "start": 4.498,
+      "end": 4.718
+    },
+    {
+      "word": "his",
+      "start": 4.958,
+      "end": 5.038
+    },
+    {
+      "word": "car,",
+      "start": 5.018,
+      "end": 5.298
+    },
+    {
+      "word": "his",
+      "start": 5.558,
+      "end": 5.638
+    },
+    {
+      "word": "watch...",
+      "start": 5.638,
+      "end": 6.298
+    },
+    {
+      "word": "and",
+      "start": 6.298,
+      "end": 6.398
+    },
+    {
+      "word": "rented",
+      "start": 6.398,
+      "end": 6.598
+    },
+    {
+      "word": "a",
+      "start": 6.598,
+      "end": 6.738
+    },
+    {
+      "word": "tuxedo",
+      "start": 6.738,
+      "end": 7.158
+    },
+    {
+      "word": "just",
+      "start": 7.158,
+      "end": 7.438
+    },
+    {
+      "word": "to",
+      "start": 7.438,
+      "end": 7.578
+    },
+    {
+      "word": "fly",
+      "start": 7.578,
+      "end": 7.778
+    },
+    {
+      "word": "to",
+      "start": 7.778,
+      "end": 7.898
+    },
+    {
+      "word": "Las",
+      "start": 7.898,
+      "end": 8.098
+    },
+    {
+      "word": "Vegas.",
+      "start": 8.098,
+      "end": 8.398
+    },
+    {
+      "word": "All",
+      "start": 8.844,
+      "end": 8.944
+    },
+    {
+      "word": "to",
+      "start": 8.944,
+      "end": 9.044
+    },
+    {
+      "word": "bet",
+      "start": 9.044,
+      "end": 9.124
+    },
+    {
+      "word": "it",
+      "start": 9.124,
+      "end": 9.204
+    },
+    {
+      "word": "on",
+      "start": 9.184,
+      "end": 9.284
+    },
+    {
+      "word": "ONE",
+      "start": 9.284,
+      "end": 9.504
+    },
+    {
+      "word": "single",
+      "start": 9.504,
+      "end": 9.784
+    },
+    {
+      "word": "spin",
+      "start": 9.784,
+      "end": 10.044
+    },
+    {
+      "word": "of",
+      "start": 10.044,
+      "end": 10.164
+    },
+    {
+      "word": "roulette!",
+      "start": 10.164,
+      "end": 10.384
+    },
+    {
+      "word": "He",
+      "start": 11.46,
+      "end": 11.564
+    },
+    {
+      "word": "pushed",
+      "start": 11.564,
+      "end": 11.875
+    },
+    {
+      "word": "one",
+      "start": 11.875,
+      "end": 12.031
+    },
+    {
+      "word": "hundred",
+      "start": 12.031,
+      "end": 12.394
+    },
+    {
+      "word": "thirty-five",
+      "start": 12.394,
+      "end": 12.965
+    },
+    {
+      "word": "thousand",
+      "start": 12.965,
+      "end": 13.38
+    },
+    {
+      "word": "dollars...",
+      "start": 13.38,
+      "end": 13.744
+    },
+    {
+      "word": "all",
+      "start": 13.744,
+      "end": 13.899
+    },
+    {
+      "word": "on",
+      "start": 13.899,
+      "end": 14.003
+    },
+    {
+      "word": "red!",
+      "start": 14.003,
+      "end": 14.159
+    },
+    {
+      "word": "The",
+      "start": 14.888,
+      "end": 14.988
+    },
+    {
+      "word": "whole",
+      "start": 14.988,
+      "end": 15.128
+    },
+    {
+      "word": "casino",
+      "start": 15.128,
+      "end": 15.508
+    },
+    {
+      "word": "froze.",
+      "start": 15.508,
+      "end": 15.848
+    },
+    {
+      "word": "Nobody",
+      "start": 16.428,
+      "end": 16.668
+    },
+    {
+      "word": "could",
+      "start": 16.668,
+      "end": 16.908
+    },
+    {
+      "word": "believe",
+      "start": 16.908,
+      "end": 17.188
+    },
+    {
+      "word": "what",
+      "start": 17.188,
+      "end": 17.408
+    },
+    {
+      "word": "they",
+      "start": 17.408,
+      "end": 17.528
+    },
+    {
+      "word": "were",
+      "start": 17.528,
+      "end": 17.608
+    },
+    {
+      "word": "seeing.",
+      "start": 17.608,
+      "end": 17.888
+    },
+    {
+      "word": "The",
+      "start": 19.035,
+      "end": 19.115
+    },
+    {
+      "word": "little",
+      "start": 19.115,
+      "end": 19.275
+    },
+    {
+      "word": "ball",
+      "start": 19.275,
+      "end": 19.455
+    },
+    {
+      "word": "spun...",
+      "start": 19.455,
+      "end": 20.175
+    },
+    {
+      "word": "and",
+      "start": 20.175,
+      "end": 20.255
+    },
+    {
+      "word": "spun...",
+      "start": 20.255,
+      "end": 21.035
+    },
+    {
+      "word": "and",
+      "start": 21.035,
+      "end": 21.175
+    },
+    {
+      "word": "everyone",
+      "start": 21.175,
+      "end": 21.455
+    },
+    {
+      "word": "held",
+      "start": 21.455,
+      "end": 21.655
+    },
+    {
+      "word": "their",
+      "start": 21.655,
+      "end": 21.815
+    },
+    {
+      "word": "breath...",
+      "start": 21.815,
+      "end": 22.195
+    },
+    {
+      "word": "SEVEN",
+      "start": 23.753,
+      "end": 24.042
+    },
+    {
+      "word": "RED!",
+      "start": 24.042,
+      "end": 24.216
+    },
+    {
+      "word": "The",
+      "start": 24.216,
+      "end": 24.389
+    },
+    {
+      "word": "madman",
+      "start": 24.389,
+      "end": 24.736
+    },
+    {
+      "word": "doubled",
+      "start": 24.736,
+      "end": 25.141
+    },
+    {
+      "word": "it",
+      "start": 25.141,
+      "end": 25.256
+    },
+    {
+      "word": "all",
+      "start": 25.256,
+      "end": 25.43
+    },
+    {
+      "word": "and",
+      "start": 25.43,
+      "end": 25.603
+    },
+    {
+      "word": "walked",
+      "start": 25.603,
+      "end": 25.95
+    },
+    {
+      "word": "away",
+      "start": 25.95,
+      "end": 26.182
+    },
+    {
+      "word": "with",
+      "start": 26.182,
+      "end": 26.413
+    },
+    {
+      "word": "two",
+      "start": 26.413,
+      "end": 26.586
+    },
+    {
+      "word": "hundred",
+      "start": 26.586,
+      "end": 26.991
+    },
+    {
+      "word": "seventy",
+      "start": 26.991,
+      "end": 27.396
+    },
+    {
+      "word": "grand!",
+      "start": 27.396,
+      "end": 27.685
+    },
+    {
+      "word": "Brave",
+      "start": 28.549,
+      "end": 28.849
+    },
+    {
+      "word": "or",
+      "start": 28.849,
+      "end": 29.269
+    },
+    {
+      "word": "totally",
+      "start": 29.269,
+      "end": 29.589
+    },
+    {
+      "word": "insane?",
+      "start": 29.589,
+      "end": 29.989
+    },
+    {
+      "word": "Tell",
+      "start": 30.449,
+      "end": 30.649
+    },
+    {
+      "word": "me,",
+      "start": 30.649,
+      "end": 30.809
+    },
+    {
+      "word": "would",
+      "start": 31.089,
+      "end": 31.289
+    },
+    {
+      "word": "you",
+      "start": 31.289,
+      "end": 31.389
+    },
+    {
+      "word": "have",
+      "start": 31.389,
+      "end": 31.509
+    },
+    {
+      "word": "the",
+      "start": 31.509,
+      "end": 31.609
+    },
+    {
+      "word": "guts?",
+      "start": 31.609,
+      "end": 31.749
+    }
+  ]
+}
