@@ -15,7 +15,10 @@ import argparse
 import os
 from pathlib import Path
 
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+SCOPES = [
+    "https://www.googleapis.com/auth/youtube.upload",
+    "https://www.googleapis.com/auth/youtube.readonly",
+]
 HERE = Path(__file__).resolve().parent
 CLIENT_SECRET = HERE / "client_secret.json"
 TOKEN_FILE = HERE / "token.json"
